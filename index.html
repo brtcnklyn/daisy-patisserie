@@ -947,6 +947,7 @@
     <a href="#hero" onclick="closeMenu()">Ana Sayfa</a>
     <a href="#urunler" onclick="closeMenu();goCat('tatli')">Tatlılar</a>
     <a href="#urunler" onclick="closeMenu();goCat('sandvic')">Sandviç &amp; Tost</a>
+    <a href="#urunler" onclick="closeMenu();goCat('kurabiye')">Kurabiye &amp; Atıştırmalık</a>
     <a href="#hizmetler" onclick="closeMenu()">Hizmetler</a>
     <a href="#catering" onclick="closeMenu()">Catering</a>
     <a href="#kariyer" onclick="closeMenu()">Hakkımızda</a>
@@ -964,6 +965,7 @@
     <nav class="hdr-nav" aria-label="Ürünler">
       <a href="#urunler" onclick="goCat('tatli')">Tatlılar</a>
       <a href="#urunler" onclick="goCat('sandvic')">Sandviç &amp; Tost</a>
+      <a href="#urunler" onclick="goCat('kurabiye')">Kurabiye</a>
       <a href="#hizmetler">Hizmetler</a>
       <a href="#catering">Catering</a>
     </nav>
@@ -1044,6 +1046,7 @@
       <button class="tab-main active" data-grp="all" onclick="setGroup('all')">Tümü</button>
       <button class="tab-main" data-grp="tatli" onclick="setGroup('tatli')">Tatlılar</button>
       <button class="tab-main" data-grp="sandvic" onclick="setGroup('sandvic')">Sandviç &amp; Tost</button>
+      <button class="tab-main" data-grp="kurabiye" onclick="setGroup('kurabiye')">Kurabiye &amp; Atıştırmalık</button>
     </div>
     <div class="product-filter-bar" id="productFilterBar" role="group" aria-label="Saklama türü">
       <button class="filter-btn active" onclick="filterProducts('all', this)">Tümü <span class="filter-count" id="fcAll"></span></button>
@@ -1067,6 +1070,16 @@
     <button class="tab-sub" data-sub="gurme" onclick="setSub('gurme')">Gurme</button>
     <button class="tab-sub" data-sub="tost" onclick="setSub('tost')">Tost</button>
     <button class="tab-sub" data-sub="unlu" onclick="setSub('unlu')">Unlu Mamul</button>
+  </div>
+
+  <div class="sub-tabs" data-grp="kurabiye" hidden>
+    <button class="tab-sub active" data-sub="all" onclick="setSub('all')">Tümü</button>
+    <button class="tab-sub" data-sub="bardak" onclick="setSub('bardak')">Bardak Kurabiye</button>
+    <button class="tab-sub" data-sub="glutensiz" onclick="setSub('glutensiz')">Glutensiz</button>
+    <button class="tab-sub" data-sub="cookie" onclick="setSub('cookie')">Amerikan Cookie</button>
+    <button class="tab-sub" data-sub="dipbite" onclick="setSub('dipbite')">Dip &amp; Bite</button>
+    <button class="tab-sub" data-sub="atistirmalik" onclick="setSub('atistirmalik')">Galeta &amp; Cips</button>
+    <button class="tab-sub" data-sub="draje" onclick="setSub('draje')">Draje</button>
   </div>
 
   <div class="no-results-msg" id="noResultsMsg">Aradığınız isimde bir ürün bulunamadı. Farklı bir kelime deneyin.</div>
@@ -2423,6 +2436,666 @@ Klasik mozaik pastayı, yoğun ve parlak çikolata sosuyla bir üst seviyeye ta�
         </a>
       </div>
     </div>
+    <div class="product-card reveal reveal-delay-1" onclick="openProduct(61)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-7cbd8bcfb2.jpg" alt="Kakaolu Bardak Kurabiye" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Bardak Kurabiye</span>
+        <h4>Kakaolu Bardak Kurabiye</h4>
+        <p>150 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-2" onclick="openProduct(62)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-6fcadfc7b4.jpg" alt="Portakallı Bardak Kurabiye" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Bardak Kurabiye</span>
+        <h4>Portakallı Bardak Kurabiye</h4>
+        <p>150 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal" onclick="openProduct(63)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-761778138f.jpg" alt="Damla Sakızlı Bardak Kurabiye" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Bardak Kurabiye</span>
+        <h4>Damla Sakızlı Bardak Kurabiye</h4>
+        <p>150 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-1" onclick="openProduct(64)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-36f29227c2.jpg" alt="Damla Çikolatalı Bardak Kurabiye" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Bardak Kurabiye</span>
+        <h4>Damla Çikolatalı Bardak Kurabiye</h4>
+        <p>150 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-2" onclick="openProduct(65)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-f9ed63d7d5.jpg" alt="Tarçınlı Bardak Kurabiye" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Bardak Kurabiye</span>
+        <h4>Tarçınlı Bardak Kurabiye</h4>
+        <p>150 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal" onclick="openProduct(66)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-d9d47136b1.jpg" alt="Un Kurabiyesi (Bardak)" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Bardak Kurabiye</span>
+        <h4>Un Kurabiyesi (Bardak)</h4>
+        <p>150 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-1" onclick="openProduct(67)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-197a6526bc.jpg" alt="Susamlı Bardak Kurabiye (Tuzlu)" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Bardak Kurabiye</span>
+        <h4>Susamlı Bardak Kurabiye (Tuzlu)</h4>
+        <p>150 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-2" onclick="openProduct(68)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-4ac876b317.jpg" alt="Çörekotlu Bardak Kurabiye (Tuzlu)" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Bardak Kurabiye</span>
+        <h4>Çörekotlu Bardak Kurabiye (Tuzlu)</h4>
+        <p>150 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal" onclick="openProduct(69)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-903e1f112b.jpg" alt="Çekirdekli Bardak Kurabiye (Tuzlu)" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Bardak Kurabiye</span>
+        <h4>Çekirdekli Bardak Kurabiye (Tuzlu)</h4>
+        <p>150 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-1" onclick="openProduct(70)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-9dbb5b948a.jpg" alt="Dip &amp; Bite – Sade" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Dip &amp; Bite</span>
+        <h4>Dip &amp; Bite – Sade</h4>
+        <p>100 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-2" onclick="openProduct(71)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-b04cf64b94.jpg" alt="Dip &amp; Bite – Kakaolu" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Dip &amp; Bite</span>
+        <h4>Dip &amp; Bite – Kakaolu</h4>
+        <p>100 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal" onclick="openProduct(72)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-74859a916d.jpg" alt="Keçiboynuzu Unlu Bardak Kurabiye" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Glutensiz</span>
+        <h4>Keçiboynuzu Unlu Bardak Kurabiye</h4>
+        <p>125 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-1" onclick="openProduct(73)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-a47106946d.jpg" alt="Greçka Unlu Bardak Kurabiye" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Glutensiz</span>
+        <h4>Greçka Unlu Bardak Kurabiye</h4>
+        <p>125 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-2" onclick="openProduct(74)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-728fe4a1c2.jpg" alt="Kinoa Unlu Bardak Kurabiye" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Glutensiz</span>
+        <h4>Kinoa Unlu Bardak Kurabiye</h4>
+        <p>125 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal" onclick="openProduct(75)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-5156333008.jpg" alt="Sorgum Unlu Bardak Kurabiye" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Glutensiz</span>
+        <h4>Sorgum Unlu Bardak Kurabiye</h4>
+        <p>125 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-1" onclick="openProduct(76)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-088d80ab53.jpg" alt="Nohut Unlu Bardak Kurabiye (Tuzlu)" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Glutensiz</span>
+        <h4>Nohut Unlu Bardak Kurabiye (Tuzlu)</h4>
+        <p>125 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-2" onclick="openProduct(77)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-4e1d0b7356.jpg" alt="Kakaolu Protein Cookie" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Glutensiz</span>
+        <h4>Kakaolu Protein Cookie</h4>
+        <p>100 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal" onclick="openProduct(78)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-800f6633ce.jpg" alt="Sade Protein Cookie" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Glutensiz</span>
+        <h4>Sade Protein Cookie</h4>
+        <p>100 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-1" onclick="openProduct(79)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-e2d1287083.jpg" alt="Kakaolu Bademli Biscotti" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Glutensiz</span>
+        <h4>Kakaolu Bademli Biscotti</h4>
+        <p>80 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-2" onclick="openProduct(80)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-6f29bae4bb.jpg" alt="Portakallı Çikolatalı Biscotti" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Glutensiz</span>
+        <h4>Portakallı Çikolatalı Biscotti</h4>
+        <p>80 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal" onclick="openProduct(81)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-34e5ec7989.jpg" alt="Kinoa Cipsi (Glutensiz / Vegan)" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Atıştırmalık</span>
+        <h4>Kinoa Cipsi (Glutensiz / Vegan)</h4>
+        <p>20 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-1" onclick="openProduct(82)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-52d5132511.jpg" alt="Fındıklı Çikolatalı Amerikan Cookie" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Amerikan Cookie</span>
+        <h4>Fındıklı Çikolatalı Amerikan Cookie</h4>
+        <p>40 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-2" onclick="openProduct(83)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-d712c9f5f6.jpg" alt="Limonlu Beyaz Çikolatalı Amerikan Cookie" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Amerikan Cookie</span>
+        <h4>Limonlu Beyaz Çikolatalı Amerikan Cookie</h4>
+        <p>40 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal" onclick="openProduct(84)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-e0f063037e.jpg" alt="Brownie Kurabiye" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Amerikan Cookie</span>
+        <h4>Brownie Kurabiye</h4>
+        <p>40 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-1" onclick="openProduct(85)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-34e5ec7989.jpg" alt="Ayçekirdekli Bardak Galeta" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Atıştırmalık</span>
+        <h4>Ayçekirdekli Bardak Galeta</h4>
+        <p>70 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-2" onclick="openProduct(86)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-34e5ec7989.jpg" alt="Susamlı Bardak Galeta" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Atıştırmalık</span>
+        <h4>Susamlı Bardak Galeta</h4>
+        <p>70 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal" onclick="openProduct(87)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-2eec827099.jpg" alt="Badem Draje (Sütlü / Bitter / Beyaz)" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Draje</span>
+        <h4>Badem Draje (Sütlü / Bitter / Beyaz)</h4>
+        <p>100 gr. Bir kolide 12 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-1" onclick="openProduct(88)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-0ce861f578.jpg" alt="Bisküvi Draje (Sütlü / Bitter / Beyaz)" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Draje</span>
+        <h4>Bisküvi Draje (Sütlü / Bitter / Beyaz)</h4>
+        <p>75 gr. Bir kolide 12 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-2" onclick="openProduct(89)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-ca48c4ea69.jpg" alt="Portakal Draje (Sütlü)" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Draje</span>
+        <h4>Portakal Draje (Sütlü)</h4>
+        <p>100 gr. Bir kolide 12 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+    <div class="product-card reveal" onclick="openProduct(90)" data-frozen="false">
+      <div class="product-img">
+        <img src="img/urun-ec9031e7fd.jpg" alt="Çakıl Taşı Draje (Renkli)" loading="lazy">
+        <div class="product-overlay"><span>Detay Gör</span></div>
+        <span class="fresh-badge">Taze</span>
+      </div>
+      <div class="product-body">
+        <span class="product-tag-inline">Draje</span>
+        <h4>Çakıl Taşı Draje (Renkli)</h4>
+        <p>100 gr. Bir kolide 12 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.</p>
+      </div>
+      <div class="product-cta-row">
+        <button class="btn-cart" onclick="addToCart(event, this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Sepete Ekle
+        </button>
+        <a class="btn-order-direct" onclick="orderDirect(event, this)" href="#">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.104 1.523 5.827L0 24l6.341-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.01-1.374l-.359-.214-3.767.896.958-3.668-.234-.374A9.818 9.818 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"/></svg>
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
   </div>
 </section>
 <div class="more-wrap" id="moreWrap"><button class="btn-line" onclick="showMore()">Daha Fazla Göster</button></div>
@@ -2657,6 +3330,36 @@ const PRODUCT_DATA = [
   { img: "img/urun-8dc1af4f4c.jpg", tag: "Tost", name: "Pizza Tost", frozen: true, isWhole: false, desc: "200 gr. Bir kutuda 40 adet bulunur. Donuk olarak teslim edilir, raf ömrü 9 aydır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Pizza%20Tost%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
   { img: "img/urun-73c0ebc7db.jpg", tag: "Unlu Mamul", name: "Tereyağlı Kruvasan", frozen: true, isWhole: false, desc: "90 gr. Bir kutuda 17 adet bulunur. Pişmiş ve donuk olarak teslim edilir, raf ömrü 9 aydır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Tereya%C4%9Fl%C4%B1%20Kruvasan%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
   { img: "img/urun-559b59252c.jpg", tag: "Unlu Mamul", name: "Çikolatalı Kruvasan", frozen: true, isWhole: false, desc: "90 gr. Bir kutuda 20 adet bulunur. Pişmiş ve donuk olarak teslim edilir, raf ömrü 9 aydır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20%C3%87ikolatal%C4%B1%20Kruvasan%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-7cbd8bcfb2.jpg", tag: "Bardak Kurabiye", name: "Kakaolu Bardak Kurabiye", frozen: false, isWhole: false, desc: "150 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Kakaolu%20Bardak%20Kurabiye%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-6fcadfc7b4.jpg", tag: "Bardak Kurabiye", name: "Portakallı Bardak Kurabiye", frozen: false, isWhole: false, desc: "150 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Portakall%C4%B1%20Bardak%20Kurabiye%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-761778138f.jpg", tag: "Bardak Kurabiye", name: "Damla Sakızlı Bardak Kurabiye", frozen: false, isWhole: false, desc: "150 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Damla%20Sak%C4%B1zl%C4%B1%20Bardak%20Kurabiye%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-36f29227c2.jpg", tag: "Bardak Kurabiye", name: "Damla Çikolatalı Bardak Kurabiye", frozen: false, isWhole: false, desc: "150 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Damla%20%C3%87ikolatal%C4%B1%20Bardak%20Kurabiye%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-f9ed63d7d5.jpg", tag: "Bardak Kurabiye", name: "Tarçınlı Bardak Kurabiye", frozen: false, isWhole: false, desc: "150 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Tar%C3%A7%C4%B1nl%C4%B1%20Bardak%20Kurabiye%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-d9d47136b1.jpg", tag: "Bardak Kurabiye", name: "Un Kurabiyesi (Bardak)", frozen: false, isWhole: false, desc: "150 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Un%20Kurabiyesi%20(Bardak)%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-197a6526bc.jpg", tag: "Bardak Kurabiye", name: "Susamlı Bardak Kurabiye (Tuzlu)", frozen: false, isWhole: false, desc: "150 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Susaml%C4%B1%20Bardak%20Kurabiye%20(Tuzlu)%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-4ac876b317.jpg", tag: "Bardak Kurabiye", name: "Çörekotlu Bardak Kurabiye (Tuzlu)", frozen: false, isWhole: false, desc: "150 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20%C3%87%C3%B6rekotlu%20Bardak%20Kurabiye%20(Tuzlu)%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-903e1f112b.jpg", tag: "Bardak Kurabiye", name: "Çekirdekli Bardak Kurabiye (Tuzlu)", frozen: false, isWhole: false, desc: "150 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20%C3%87ekirdekli%20Bardak%20Kurabiye%20(Tuzlu)%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-9dbb5b948a.jpg", tag: "Dip & Bite", name: "Dip & Bite – Sade", frozen: false, isWhole: false, desc: "100 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Dip%20%26%20Bite%20%E2%80%93%20Sade%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-b04cf64b94.jpg", tag: "Dip & Bite", name: "Dip & Bite – Kakaolu", frozen: false, isWhole: false, desc: "100 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Dip%20%26%20Bite%20%E2%80%93%20Kakaolu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-74859a916d.jpg", tag: "Glutensiz", name: "Keçiboynuzu Unlu Bardak Kurabiye", frozen: false, isWhole: false, desc: "125 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Ke%C3%A7iboynuzu%20Unlu%20Bardak%20Kurabiye%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-a47106946d.jpg", tag: "Glutensiz", name: "Greçka Unlu Bardak Kurabiye", frozen: false, isWhole: false, desc: "125 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Gre%C3%A7ka%20Unlu%20Bardak%20Kurabiye%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-728fe4a1c2.jpg", tag: "Glutensiz", name: "Kinoa Unlu Bardak Kurabiye", frozen: false, isWhole: false, desc: "125 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Kinoa%20Unlu%20Bardak%20Kurabiye%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-5156333008.jpg", tag: "Glutensiz", name: "Sorgum Unlu Bardak Kurabiye", frozen: false, isWhole: false, desc: "125 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Sorgum%20Unlu%20Bardak%20Kurabiye%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-088d80ab53.jpg", tag: "Glutensiz", name: "Nohut Unlu Bardak Kurabiye (Tuzlu)", frozen: false, isWhole: false, desc: "125 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Nohut%20Unlu%20Bardak%20Kurabiye%20(Tuzlu)%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-4e1d0b7356.jpg", tag: "Glutensiz", name: "Kakaolu Protein Cookie", frozen: false, isWhole: false, desc: "100 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Kakaolu%20Protein%20Cookie%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-800f6633ce.jpg", tag: "Glutensiz", name: "Sade Protein Cookie", frozen: false, isWhole: false, desc: "100 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Sade%20Protein%20Cookie%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-e2d1287083.jpg", tag: "Glutensiz", name: "Kakaolu Bademli Biscotti", frozen: false, isWhole: false, desc: "80 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Kakaolu%20Bademli%20Biscotti%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-6f29bae4bb.jpg", tag: "Glutensiz", name: "Portakallı Çikolatalı Biscotti", frozen: false, isWhole: false, desc: "80 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Portakall%C4%B1%20%C3%87ikolatal%C4%B1%20Biscotti%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-34e5ec7989.jpg", tag: "Atıştırmalık", name: "Kinoa Cipsi (Glutensiz / Vegan)", frozen: false, isWhole: false, desc: "20 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Kinoa%20Cipsi%20(Glutensiz%20%2F%20Vegan)%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-52d5132511.jpg", tag: "Amerikan Cookie", name: "Fındıklı Çikolatalı Amerikan Cookie", frozen: false, isWhole: false, desc: "40 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20F%C4%B1nd%C4%B1kl%C4%B1%20%C3%87ikolatal%C4%B1%20Amerikan%20Cookie%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-d712c9f5f6.jpg", tag: "Amerikan Cookie", name: "Limonlu Beyaz Çikolatalı Amerikan Cookie", frozen: false, isWhole: false, desc: "40 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Limonlu%20Beyaz%20%C3%87ikolatal%C4%B1%20Amerikan%20Cookie%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-e0f063037e.jpg", tag: "Amerikan Cookie", name: "Brownie Kurabiye", frozen: false, isWhole: false, desc: "40 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Brownie%20Kurabiye%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-34e5ec7989.jpg", tag: "Atıştırmalık", name: "Ayçekirdekli Bardak Galeta", frozen: false, isWhole: false, desc: "70 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Ay%C3%A7ekirdekli%20Bardak%20Galeta%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-34e5ec7989.jpg", tag: "Atıştırmalık", name: "Susamlı Bardak Galeta", frozen: false, isWhole: false, desc: "70 gr. Bir kolide 24 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Susaml%C4%B1%20Bardak%20Galeta%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-2eec827099.jpg", tag: "Draje", name: "Badem Draje (Sütlü / Bitter / Beyaz)", frozen: false, isWhole: false, desc: "100 gr. Bir kolide 12 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Badem%20Draje%20(S%C3%BCtl%C3%BC%20%2F%20Bitter%20%2F%20Beyaz)%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-0ce861f578.jpg", tag: "Draje", name: "Bisküvi Draje (Sütlü / Bitter / Beyaz)", frozen: false, isWhole: false, desc: "75 gr. Bir kolide 12 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Bisk%C3%BCvi%20Draje%20(S%C3%BCtl%C3%BC%20%2F%20Bitter%20%2F%20Beyaz)%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-ca48c4ea69.jpg", tag: "Draje", name: "Portakal Draje (Sütlü)", frozen: false, isWhole: false, desc: "100 gr. Bir kolide 12 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20Portakal%20Draje%20(S%C3%BCtl%C3%BC)%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
+  { img: "img/urun-ec9031e7fd.jpg", tag: "Draje", name: "Çakıl Taşı Draje (Renkli)", frozen: false, isWhole: false, desc: "100 gr. Bir kolide 12 adet bulunur. Koli halinde teslim edilir; serin, kuru ve güneş görmeyen yerde saklanır.", wa: "https://wa.me/905318575258?text=Merhaba%2C%20%C3%87ak%C4%B1l%20Ta%C5%9F%C4%B1%20Draje%20(Renkli)%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." },
 ];
 
 // ══════════════════════════════
@@ -3013,7 +3716,8 @@ function pulseCartFab() {
 const PAGE_SIZE = 12;
 const CAT_MAP = {
   tatli: { cheesecake: ['Cheesecake'], pasta: ['Pasta'], brownie: ['Brownie'], cup: ['Cup Dessert', 'Tiramisu', 'Sütlaç'] },
-  sandvic: { panini: ['Panini'], aperto: ['Aperto'], bagel: ['Bagel'], bunwich: ['Bunwich'], gurme: ['Gurme Sandviç'], tost: ['Tost'], unlu: ['Unlu Mamul'] }
+  sandvic: { panini: ['Panini'], aperto: ['Aperto'], bagel: ['Bagel'], bunwich: ['Bunwich'], gurme: ['Gurme Sandviç'], tost: ['Tost'], unlu: ['Unlu Mamul'] },
+  kurabiye: { bardak: ['Bardak Kurabiye'], glutensiz: ['Glutensiz'], cookie: ['Amerikan Cookie'], dipbite: ['Dip & Bite'], atistirmalik: ['Atıştırmalık'], draje: ['Draje'] }
 };
 let _grp = 'all', _sub = 'all', _state = 'all', _searchQ = '', _limit = PAGE_SIZE;
 
